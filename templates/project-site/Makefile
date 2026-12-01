@@ -63,6 +63,7 @@ deps:
 	$(call deps_extra)
 
 deps-extra-apt:
+	apt-get update
 	apt-get install -y markdownlint
 
 deps-upgrade:
