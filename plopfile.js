@@ -1,5 +1,9 @@
 export default function (plop) {
 
+  plop.setHelper('eq', function (a, b) {
+    return a === b;
+  });
+
   plop.setHelper('copyrightYear', function () {
     return new Date().getFullYear();
   });
@@ -78,6 +82,7 @@ export default function (plop) {
         templateFiles: [
           'templates/project-site/.*/*/*/*',
           'templates/project-site/.*/*/*',
+          'templates/project-site/.*/*',
           'templates/project-site/**/.*',
           'templates/project-site/**/*'
         ]
@@ -110,6 +115,7 @@ export default function (plop) {
         templateFiles: [
           'templates/doco-site/.*/*/*/*',
           'templates/doco-site/.*/*/*',
+          'templates/doco-site/.*/*',
           'templates/doco-site/**/.*',
           'templates/doco-site/**/*'
         ]
